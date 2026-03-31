@@ -1,0 +1,61 @@
+/* ── Remove top whitespace ── */
+.block-container {
+    padding-top: 1.5rem !important;
+}
+
+/* ── Sidebar image: ensure it renders at correct size and is visible ── */
+[data-testid="stSidebar"] img {
+    display: block;
+    border-radius: 8px;
+}
+
+/* ── Sidebar collapse / expand arrow buttons (◂ ▸) ── */
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"] button {
+    background-color: #e2e8f0 !important;
+    border: 1px solid #94a3b8 !important;
+    border-radius: 50% !important;
+}
+[data-testid="stSidebarCollapseButton"] button:hover,
+[data-testid="stSidebarCollapsedControl"] button:hover {
+    background-color: #20B2AA !important;
+    border-color: #20B2AA !important;
+}
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stSidebarCollapsedControl"] svg {
+    fill: #1e293b !important;
+    stroke: #1e293b !important;
+}
+[data-testid="stSidebarCollapseButton"] button:hover svg,
+[data-testid="stSidebarCollapsedControl"] button:hover svg {
+    fill: #ffffff !important;
+    stroke: #ffffff !important;
+}
+
+/* ── Tabs ── */
+.stTabs [data-baseweb="tab-list"] { gap: 10px; }
+.stTabs [data-baseweb="tab"] {
+    border-radius: 10px 10px 0 0;
+    padding: 10px 20px;
+}
+.stTabs [aria-selected="true"] {
+    background-color: rgba(32,178,170,0.1) !important;
+    color: #20B2AA !important;
+    border-bottom: 2px solid #20B2AA !important;
+}
+
+/* ── Buttons ── */
+.stButton > button {
+    border: 1px solid #20B2AA !important;
+    border-radius: 8px !important;
+    color: #20B2AA !important;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+.stButton > button:hover {
+    background-color: #20B2AA !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 14px rgba(32,178,170,0.35) !important;
+}
+
+/* ── Headings ── */
+h1, h2, h3 { color: #20B2AA !important; }
